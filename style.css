@@ -28,3 +28,19 @@ Text Domain: framework
 .closing, .closing * {
     font-family: var(--font);
 }
+
+/* Título del hero: el tema padre y el Kit de Elementor imponen Raleway, color oscuro y otro tamaño en h1.
+   Se fija el estilo de la app (Qanelas, tinta, clamp 54–82 px). */
+body .hero h1 {
+    font-family: var(--font);
+    color: var(--ink);
+    font-size: clamp(54px, 5.8vw, 82px);
+    line-height: .99;
+    letter-spacing: -.05em;
+    font-weight: 300;
+}
+body .hero h1 strong {
+    font-family: var(--font);
+    color: inherit;
+    font-weight: 700;
+}
