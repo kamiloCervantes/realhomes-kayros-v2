@@ -24,7 +24,7 @@ function kayros_v2_assets()
     wp_enqueue_style('kayros-experience', $uri . '/assets/css/experience.css', array('kayros-qanelas'), filemtime($dir . '/assets/css/experience.css'));
     // portals.css contiene los estilos del buscador global del encabezado (.global-search, .global-nav-row…); la app lo carga en todas las páginas.
     wp_enqueue_style('kayros-portals', $uri . '/assets/css/portals.css', array('kayros-experience'), filemtime($dir . '/assets/css/portals.css'));
-    wp_enqueue_style('kayros-v2-style', get_stylesheet_uri(), array('kayros-portals'), KAYROS_V2_VERSION);
+    wp_enqueue_style('kayros-v2-style', get_stylesheet_uri(), array('kayros-portals'), filemtime($dir . '/style.css'));
 
     wp_enqueue_script('kayros-ui', $uri . '/assets/js/kayros-ui.js', array(), filemtime($dir . '/assets/js/kayros-ui.js'), true);
 }

@@ -44,3 +44,14 @@ body .hero h1 strong {
     color: inherit;
     font-weight: 700;
 }
+
+/* Móvil: el bloque de búsqueda (Comprar / Arrendar / Proyectos nuevos) va encima del hero.
+   En la app el orden móvil es texto → búsqueda → imagen; aquí pasa a búsqueda → texto → imagen.
+   Solo ≤640 px; en escritorio la búsqueda sigue solapando la base del hero. */
+@media (max-width: 640px) {
+    body .hero .search-wrap {
+        order: -1;
+        margin-top: 18px;
+        margin-bottom: 0;
+    }
+}
