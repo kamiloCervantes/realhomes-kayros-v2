@@ -45,9 +45,9 @@ body .hero h1 strong {
     font-weight: 700;
 }
 
-/* Móvil (≤640 px): título del hero un 25 % más pequeño (54 px → 40,5 px). */
+/* Móvil (≤640 px): título del hero un 47,5 % más pequeño en total (54 px → 40,5 px → 28,35 px). */
 @media (max-width: 640px) {
     body .hero h1 {
-        font-size: 40.5px;
+        font-size: 28.35px;
     }
 }
