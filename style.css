@@ -45,12 +45,20 @@ body .hero h1 strong {
     font-weight: 700;
 }
 
-/* Móvil (≤640 px): título del hero más pequeño (54 → 40,5 → 28,35 px) y +15 % (32,6 px), sin saltos de línea. */
+/* Móvil (≤640 px): título del hero a 32,6 px, centrado, con un único salto de línea después de "para".
+   Los <br> del widget se ocultan y la parte en negrita pasa a bloque, lo que genera ese salto:
+   "Hay un lugar para" / "lo que viene." */
 @media (max-width: 640px) {
     body .hero h1 {
         font-size: 32.6px;
+        width: 100%;
+        max-width: none;
+        text-align: center;
     }
     body .hero h1 br {
         display: none;
+    }
+    body .hero h1 strong {
+        display: block;
     }
 }
