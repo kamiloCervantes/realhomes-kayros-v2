@@ -1,0 +1,21 @@
+/* Qanelas · fuentes suministradas por Kayros, alojadas con el sitio. */
+@font-face{font-family:'Qanelas';font-style:normal;font-weight:900;font-display:swap;src:url('../fonts/Qanelas-Black.woff2') format('woff2');}
+@font-face{font-family:'Qanelas';font-style:italic;font-weight:900;font-display:swap;src:url('../fonts/Qanelas-BlackItalic.woff2') format('woff2');}
+@font-face{font-family:'Qanelas';font-style:normal;font-weight:700;font-display:swap;src:url('../fonts/Qanelas-Bold.woff2') format('woff2');}
+@font-face{font-family:'Qanelas';font-style:italic;font-weight:700;font-display:swap;src:url('../fonts/Qanelas-BoldItalic.woff2') format('woff2');}
+@font-face{font-family:'Qanelas';font-style:normal;font-weight:800;font-display:swap;src:url('../fonts/Qanelas-ExtraBold.woff2') format('woff2');}
+@font-face{font-family:'Qanelas';font-style:italic;font-weight:800;font-display:swap;src:url('../fonts/Qanelas-ExtraBoldItalic.woff2') format('woff2');}
+@font-face{font-family:'Qanelas Heavy';font-style:normal;font-weight:900;font-display:swap;src:url('../fonts/Qanelas-Heavy.woff2') format('woff2');}
+@font-face{font-family:'Qanelas Heavy';font-style:italic;font-weight:900;font-display:swap;src:url('../fonts/Qanelas-HeavyItalic.woff2') format('woff2');}
+@font-face{font-family:'Qanelas';font-style:normal;font-weight:300;font-display:swap;src:url('../fonts/Qanelas-Light.woff2') format('woff2');}
+@font-face{font-family:'Qanelas';font-style:italic;font-weight:300;font-display:swap;src:url('../fonts/Qanelas-LightItalic.woff2') format('woff2');}
+@font-face{font-family:'Qanelas';font-style:normal;font-weight:500;font-display:swap;src:url('../fonts/Qanelas-Medium.woff2') format('woff2');}
+@font-face{font-family:'Qanelas';font-style:italic;font-weight:500;font-display:swap;src:url('../fonts/Qanelas-MediumItalic.woff2') format('woff2');}
+@font-face{font-family:'Qanelas';font-style:normal;font-weight:400;font-display:swap;src:url('../fonts/Qanelas-Regular.woff2') format('woff2');}
+@font-face{font-family:'Qanelas';font-style:italic;font-weight:400;font-display:swap;src:url('../fonts/Qanelas-RegularItalic.woff2') format('woff2');}
+@font-face{font-family:'Qanelas';font-style:normal;font-weight:600;font-display:swap;src:url('../fonts/Qanelas-SemiBold.woff2') format('woff2');}
+@font-face{font-family:'Qanelas';font-style:italic;font-weight:600;font-display:swap;src:url('../fonts/Qanelas-SemiBoldItalic.woff2') format('woff2');}
+@font-face{font-family:'Qanelas';font-style:normal;font-weight:100;font-display:swap;src:url('../fonts/Qanelas-Thin.woff2') format('woff2');}
+@font-face{font-family:'Qanelas';font-style:italic;font-weight:100;font-display:swap;src:url('../fonts/Qanelas-ThinItalic.woff2') format('woff2');}
+@font-face{font-family:'Qanelas';font-style:normal;font-weight:200;font-display:swap;src:url('../fonts/Qanelas-UltraLight.woff2') format('woff2');}
+@font-face{font-family:'Qanelas';font-style:italic;font-weight:200;font-display:swap;src:url('../fonts/Qanelas-UltraLightItalic.woff2') format('woff2');}

@@ -1,0 +1,30 @@
+/*
+Theme Name: RealHomes Kayros v2
+Template: realhomes
+Description: Subtema de RealHomes con el sistema de diseño de la app kayros_web_new (Qanelas, paleta Kayros). Reemplaza la capa visual y conserva el motor de inmuebles de RealHomes. Sucesor de realhomes-kayros.
+Author: Kayros Inmobiliaria
+Version: 0.1.0
+Text Domain: framework
+*/
+
+/* Los estilos del sistema de diseño están en assets/css/experience.css.
+   Aquí solo van ajustes de integración con WordPress. */
+
+/* La barra de administración desplaza el encabezado fijo. */
+.admin-bar .site-header { top: 32px; }
+@media (max-width: 782px) { .admin-bar .site-header { top: 46px; } }
+
+/* El tema padre fija estilos globales; se neutralizan los que chocan con el pie y el encabezado nuevos. */
+.site-header a, .site-footer a { text-decoration: none; }
+
+/* El tema padre fuerza su tipografía en h1–h6, p, a, botones y formularios.
+   Dentro de los bloques Kayros se restablece Qanelas. */
+.site-header, .site-header *,
+.site-footer, .site-footer *,
+.hero, .hero *,
+.trust-line, .trust-line *,
+.section, .section *,
+.rent-banner, .rent-banner *,
+.closing, .closing * {
+    font-family: var(--font);
+}
