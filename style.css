@@ -101,3 +101,9 @@ body .site-footer h5,
 body .site-footer h6 {
     color: #fff;
 }
+
+/* Páginas internas (nosotros, etc.): títulos en tinta, como en la app. */
+body .page-hero h1,
+body .brand-story h2 {
+    color: var(--ink);
+}
