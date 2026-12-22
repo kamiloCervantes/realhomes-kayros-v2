@@ -91,3 +91,13 @@ body .deep h3,
 body .deep h4 {
     color: inherit;
 }
+
+/* Footer: los titulares de columna van en blanco (heredan el color del footer, como en la app). */
+body .site-footer h1,
+body .site-footer h2,
+body .site-footer h3,
+body .site-footer h4,
+body .site-footer h5,
+body .site-footer h6 {
+    color: #fff;
+}
