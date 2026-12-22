@@ -73,3 +73,21 @@ body .hero h1 strong {
     text-decoration-thickness: 2px;
     text-underline-offset: 3px;
 }
+
+/*
+ * Encabezados dentro de bloques de color: heredan el color del contenedor, como en la app.
+ * Sin esto, el color de h1–h6 del tema/Elementor gana sobre la herencia y deja el texto
+ * negro sobre fondos oscuros (p. ej. la tarjeta «04 / Propietarios»).
+ */
+body .intent h3,
+body .intent h3 b,
+body .rent-banner h2,
+body .rent-banner h2 b,
+body .closing h2,
+body .closing h2 b,
+body .deep h1,
+body .deep h2,
+body .deep h3,
+body .deep h4 {
+    color: inherit;
+}
