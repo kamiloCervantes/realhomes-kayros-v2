@@ -37,7 +37,7 @@ $chevron = 'M5 12h14m-6-6 6 6-6 6';
         <form class="global-search" action="<?php echo esc_url(home_url('/')); ?>" method="get" role="search" aria-label="Búsqueda permanente de Kayros">
             <div class="global-search-input">
                 <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 21l-5-5M10.5 17a6.5 6.5 0 1 0 0-13 6.5 6.5 0 0 0 0 13Z"/></svg>
-                <input type="search" id="global-q" name="s" aria-label="Buscar inmuebles, proyectos, barrios o códigos" placeholder="Busca un inmueble, proyecto, barrio o código" autocomplete="off">
+                <input type="search" id="global-q" class="no-autocomplete" name="s" aria-label="Buscar inmuebles, proyectos, barrios o códigos" placeholder="Busca un inmueble, proyecto, barrio o código" autocomplete="off">
                 <input type="hidden" name="post_type" value="property">
                 <button type="submit" aria-label="Buscar inmuebles">
                     <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 21l-5-5M10.5 17a6.5 6.5 0 1 0 0-13 6.5 6.5 0 0 0 0 13Z"/></svg>

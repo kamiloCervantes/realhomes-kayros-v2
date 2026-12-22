@@ -62,3 +62,14 @@ body .hero h1 strong {
         display: block;
     }
 }
+
+/* Sugerencias del buscador (Meilisearch): resalte de la coincidencia */
+.gs-option mark {
+    background: transparent;
+    color: var(--ink);
+    font-weight: 800;
+    text-decoration: underline;
+    text-decoration-color: var(--yellow);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 3px;
+}
