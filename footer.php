@@ -18,28 +18,17 @@ if (is_page_template('templates/dashboard.php') || is_page_template('templates/o
                 <p>Lugares para vivir.<br>Oportunidades para crecer.</p>
                 <div class="brand-bars"><i></i><i></i><i></i><i></i></div>
             </div>
-            <div>
-                <h3>Tu próximo lugar</h3>
-                <a href="<?php echo esc_url(home_url('/comprar/')); ?>">Comprar un inmueble</a>
-                <a href="<?php echo esc_url(home_url('/arrendar/')); ?>">Buscar arriendo</a>
-                <a href="<?php echo esc_url(home_url('/proyectos/')); ?>">Proyectos nuevos</a>
-            </div>
-            <div>
-                <h3>Crece con Kayros</h3>
-                <a href="<?php echo esc_url(home_url('/propietarios/')); ?>">Vender o arrendar</a>
-                <a href="<?php echo esc_url(home_url('/constructores/')); ?>">Comercializar mi proyecto</a>
-                <a href="<?php echo esc_url(home_url('/nosotros/')); ?>">Conoce Kayros</a>
-            </div>
-            <div>
-                <h3>Hablemos</h3>
-                <a href="<?php echo esc_url(kayros_v2_whatsapp_url()); ?>">+57 312 304 9859</a>
-                <a href="mailto:callcenter@kayros.in">callcenter@kayros.in</a>
-                <span>Montería, Córdoba, Colombia.</span>
-            </div>
+            <?php
+            // Las tres columnas se administran en Apariencia → Menús (ubicaciones «Footer · columna 1, 2 y 3»).
+            // El título de cada columna es el nombre del menú. En la columna 3 un elemento con URL «#» se muestra como texto.
+            kayros_v2_footer_column('kayros-footer-1');
+            kayros_v2_footer_column('kayros-footer-2');
+            kayros_v2_footer_column('kayros-footer-3');
+            ?>
         </div>
         <div class="footer-bottom">
             <span>© <?php echo esc_html(date_i18n('Y')); ?> Kayros. Todos los derechos reservados.</span>
-            <a href="<?php echo esc_url(get_privacy_policy_url() ?: home_url('/privacidad/')); ?>">Privacidad y uso de datos</a>
+            <?php kayros_v2_menu_links('kayros-footer-legal'); // Enlaces legales: Apariencia → Menús. ?>
             <span class="slogan">EN EL TIEMPO <b>OPORTUNO</b></span>
         </div>
     </div>

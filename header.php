@@ -25,7 +25,6 @@ if ($kayros_is_app_screen) {
     return;
 }
 
-$links = kayros_v2_fallback_links();
 $chevron = 'M5 12h14m-6-6 6 6-6 6';
 ?>
 <a class="skip-link" href="#contenido"><?php esc_html_e('Ir al contenido', 'framework'); ?></a>
@@ -47,10 +46,7 @@ $chevron = 'M5 12h14m-6-6 6 6-6 6';
             <div class="global-suggestions" id="global-suggestions" role="listbox" aria-label="Sugerencias de búsqueda" hidden></div>
         </form>
         <div class="header-actions">
-            <a class="btn btn-dark global-contact" href="<?php echo esc_url(kayros_v2_whatsapp_url()); ?>">
-                <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v13H9l-6 4V4Zm4 5h10M7 13h6"/></svg>
-                <span>Hablar con un asesor</span>
-            </a>
+            <?php kayros_v2_header_cta(); // Botón de contacto: Apariencia → Menús (ubicación «Cabecera · botón de contacto»). ?>
             <button class="menu-toggle icon-button" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-menu">
                 <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
             </button>
@@ -59,30 +55,12 @@ $chevron = 'M5 12h14m-6-6 6 6-6 6';
     <div class="global-nav-row">
         <div class="wrap">
             <nav class="desktop-nav" aria-label="Principal">
-                <?php
-                if (has_nav_menu('main-menu')) {
-                    wp_nav_menu(array(
-                        'theme_location' => 'main-menu',
-                        'container'      => false,
-                        'items_wrap'     => '%3$s',
-                        'depth'          => 1,
-                        'walker'         => new Kayros_V2_Flat_Walker(),
-                    ));
-                } else {
-                    foreach ($links as $label => $url) {
-                        printf('<a href="%s">%s</a>', esc_url($url), esc_html($label));
-                    }
-                }
-                ?>
+                <?php kayros_v2_menu_links('main-menu'); // Menú principal: Apariencia → Menús («Main Menu»). ?>
             </nav>
         </div>
     </div>
     <nav id="mobile-menu" class="mobile-menu" aria-label="Menú móvil" hidden>
-        <?php foreach ($links as $label => $url) : ?>
-            <a href="<?php echo esc_url($url); ?>"><?php echo esc_html($label); ?>
-                <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="<?php echo esc_attr($chevron); ?>"/></svg>
-            </a>
-        <?php endforeach; ?>
+        <?php kayros_v2_menu_links('main-menu', $chevron); // El mismo menú principal, con flecha. ?>
     </nav>
 </header>
 <main id="contenido">
