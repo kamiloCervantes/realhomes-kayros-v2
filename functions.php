@@ -184,6 +184,28 @@ function kayros_v2_header_cta()
 }
 
 /**
+ * Ficha del inmueble: usa single-property.php de este tema aunque RealHomes tenga activado «Plantilla de detalle: ancho completo».
+ *
+ * Con ese ajuste, RealHomes redirige los inmuebles a templates/property-full-width-layout.php mediante el filtro single_template
+ * (prioridad 10) y la plantilla del tema no llega a ejecutarse. Este filtro corre después. Se respeta una plantilla elegida de forma
+ * explícita en el inmueble y los casos que el diseño no cubre (kayros-propiedades inactivo, borrador, contraseña…).
+ */
+function kayros_v2_single_property_template($template)
+{
+    if (!is_singular('property') || !class_exists('Kayros_Props_Detail')) {
+        return $template;
+    }
+    $id     = (int) get_queried_object_id();
+    $chosen = (string) get_post_meta($id, '_wp_page_template', true);
+    if ($chosen !== '' && $chosen !== 'default') {
+        return $template;
+    }
+    $own = get_stylesheet_directory() . '/single-property.php';
+    return ($id && file_exists($own) && Kayros_Props_Detail::can_render($id)) ? $own : $template;
+}
+add_filter('single_template', 'kayros_v2_single_property_template', 20);
+
+/**
  * Configuración pública de Meilisearch para el frontend.
  * Lee las constantes MEILI_FRONTEND_URL, MEILI_SEARCH_PUBLIC_KEY y MEILI_SEARCH_INDEX (las define el snippet
  * del buscador o wp-config.php). Debe ser SIEMPRE la Search API Key pública, nunca la Master/Admin Key.
