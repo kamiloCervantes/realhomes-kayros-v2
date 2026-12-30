@@ -19,3 +19,6 @@
 @media(max-width:640px){.hero{display:flex;flex-direction:column}.hero-grid{display:contents}.hero-copy{order:0}.hero .search-wrap{order:1;margin-top:0}.hero-image{order:2;margin-top:24px}.hero-image .photo-fallback{position:absolute;inset:0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
 @media print{.utility,.site-header,.concierge-toggle,.compare-bar,.site-footer,.contact-card>.btn,.favorite,.compare-link{display:none!important}.wrap{width:100%}.section{padding-block:25px}.detail-gallery{height:320px}.detail-layout{display:block}.contact-card{position:static;margin-top:30px}body{font-size:12px}}
+
+/* Cierre en móvil: logo, título y botón apilados. */
+@media(max-width:640px){.closing{flex-direction:column;align-items:flex-start}.closing>h2{flex:none}}
