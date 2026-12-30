@@ -112,3 +112,11 @@ body .brand-story h2 {
 body .page-hero.owner-hero h1 {
     color: #fff;
 }
+
+/* Tarjetas de intención: al pasar el cursor o enfocar, todo el texto toma un azul más claro que --ink. */
+body a.intent:hover,
+body a.intent:focus-visible,
+body a.intent.deep:hover > span:last-child,
+body a.intent.deep:focus-visible > span:last-child {
+    color: #3b2a7d;
+}
