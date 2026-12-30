@@ -98,8 +98,10 @@
   }
 
   function searchPage(q) {
-    var base = cfg.searchUrl || '/';
-    return base + (base.indexOf('?') === -1 ? '?' : '&') + 's=' + encodeURIComponent(q) + '&post_type=property';
+    // Mismos parámetros que envía el formulario del encabezado.
+    var params = new URLSearchParams(new FormData(form));
+    params.set('q', q);
+    return form.action + '?' + params.toString();
   }
 
   function render(q, hits) {
